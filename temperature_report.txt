@@ -1,0 +1,10 @@
+===== Task 1: Find Maximum and Minimum =====
+Highest Temperature: 35°C
+Lowest Temperature: 27°C
+
+===== Task 2: Count Hot Days =====
+Hot Days (>30°C): 3
+
+===== Task 3: Alert System =====
+Hot Days before alert: 2
+Alert! Extreme temperature 40°C detected on Day 4
